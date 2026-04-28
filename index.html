@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;500;700;800&display=swap" rel="stylesheet">
+    <title>أنظمة هبوش ألفا | Habbuşalpha Systems</title>
+    <style>
+        :root {
+            --sedef-beyazi: #FDFDFD;
+            --acik-mavi: #0EA5E9;
+            --buz-mavisi: #F0F9FF;
+        }
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--sedef-beyazi);
+            color: #1E293B;
+            scroll-behavior: smooth;
+        }
+
+        /* Jilet Gibi Keskin Animasyonlar */
+        @keyframes splitRight { from { transform: translateX(120%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+        @keyframes splitLeft { from { transform: translateX(-120%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+        
+        .animate-right { animation: splitRight 1.8s cubic-bezier(0.19, 1, 0.22, 1) forwards; }
+        .animate-left { animation: splitLeft 1.8s cubic-bezier(0.19, 1, 0.22, 1) forwards; }
+        
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(to left, transparent, var(--acik-mavi), transparent);
+            margin: 4rem 0;
+        }
+
+        .step-square {
+            border: 1px solid #E2E8F0;
+            background: white;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+        .step-square:hover {
+            border-color: var(--acik-mavi);
+            box-shadow: 0 15px 30px rgba(14, 165, 233, 0.1);
+            transform: translateY(-5px);
+        }
+        .step-number {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            font-size: 4rem;
+            font-weight: 900;
+            color: rgba(14, 165, 233, 0.05);
+            z-index: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="min-h-screen flex flex-col justify-center items-center relative bg-white">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#0ea5e9_1px,transparent_1px)] [background-size:20px_20px]"></div>
+        
+        <div class="flex flex-col md:flex-row items-center gap-6 z-10">
+            <h1 class="animate-right text-6xl md:text-9xl font-black text-slate-900 tracking-tighter">أنظمة هبوش</h1>
+            <h1 class="animate-left text-5xl md:text-8xl font-light text-sky-500 italic">ألفا</h1>
+        </div>
+        
+        <div class="mt-12 text-center z-10">
+            <p class="text-2xl text-slate-500 font-light tracking-widest uppercase">Systems & Partners</p>
+            <div class="mt-8 animate-bounce">
+                <svg class="w-8 h-8 text-sky-400 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6">
+
+        <section class="py-20">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold text-slate-800">تأسيس متاجر شوبيفاي المتكاملة</h2>
+                <p class="text-sky-600 font-bold mt-2">عالم التجارة الإلكترونية بين يديك</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="step-square p-8 rounded-lg">
+                    <span class="step-number">01</span>
+                    <h3 class="text-xl font-bold mb-4 z-10 relative">تجهيز البنية التحتية</h3>
+                    <p class="text-gray-500 text-sm z-10 relative">نبدأ بفتح متجر Shopify مع إعدادات النطاق (Domain) والبريد المهني لضمان المصداقية.</p>
+                </div>
+                <div class="step-square p-8 rounded-lg">
+                    <span class="step-number">02</span>
+                    <h3 class="text-xl font-bold mb-4 z-10 relative">ربط الموردين (Suppliers)</h3>
+                    <p class="text-gray-500 text-sm z-10 relative">تكامل تلقائي مع موردين عالميين (AliExpress, CJ) مع نظام أتمتة الطلبات.</p>
+                </div>
+                <div class="step-square p-8 rounded-lg">
+                    <span class="step-number">03</span>
+                    <h3 class="text-xl font-bold mb-4 z-10 relative">تفعيل Stripe و Uption</h3>
+                    <p class="text-gray-500 text-sm z-10 relative">إعداد بوابات الدفع العالمية لاستقبال الأموال من أي مكان في العالم وتحويلها لحسابك.</p>
+                </div>
+                <div class="step-square p-8 rounded-lg">
+                    <span class="step-number">04</span>
+                    <h3 class="text-xl font-bold mb-4 z-10 relative">اختبار التحويل (Conversion)</h3>
+                    <p class="text-gray-500 text-sm z-10 relative">فحص شامل لرحلة العميل داخل المتجر لضمان أعلى معدل مبيعات ممكن.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <section class="py-20">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold text-slate-800">تطوير الويب المخصص (Premium Web Dev)</h2>
+                <p class="text-sky-600 font-bold mt-2">برمجة خاصة حسب مقاس عملك</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <div class="step-square p-10 border-l-4 border-l-sky-400">
+                    <h3 class="text-2xl font-bold mb-4 text-slate-800 italic">01. تحليل الاحتياجات</h3>
+                    <p class="text-gray-500 leading-relaxed">نقوم بجلسة عصف ذهني لتحديد "المنطق" البرمجي الذي يحتاجه عملك، سواء كان نظام عقارات أو لوحة تحكم ذكية.</p>
+                </div>
+                <div class="step-square p-10 border-l-4 border-l-sky-400">
+                    <h3 class="text-2xl font-bold mb-4 text-slate-800 italic">02. تصميم UI/UX فريد</h3>
+                    <p class="text-gray-500 leading-relaxed">نصمم واجهات عصرية باستخدام Figma، تركز على سهولة الاستخدام وجمالية "Sedef Beyazı" المريحة للعين.</p>
+                </div>
+                <div class="step-square p-10 border-l-4 border-l-sky-400">
+                    <h3 class="text-2xl font-bold mb-4 text-slate-800 italic">03. البرمجة بالأداء الأقصى</h3>
+                    <p class="text-gray-500 leading-relaxed">نستخدم Tailwind CSS و Frameworks حديثة لضمان سرعة تحميل "جبارة" تجعل موقعك يتصدر نتائج البحث.</p>
+                </div>
+                <div class="step-square p-10 border-l-4 border-l-sky-400">
+                    <h3 class="text-2xl font-bold mb-4 text-slate-800 italic">04. الربط مع الـ API</h3>
+                    <p class="text-gray-500 leading-relaxed">ربط الموقع بأنظمة خارجية (SMS, WhatsApp, CRM) لجعل موقعك يتحدث مع عملائك تلقائياً.</p>
+                </div>
+                <div class="step-square p-10 border-l-4 border-l-sky-400">
+                    <h3 class="text-2xl font-bold mb-4 text-slate-800 italic">05. الأمن السحابي</h3>
+                    <p class="text-gray-500 leading-relaxed">تفعيل حماية Cloudflare وتشفير SSL لضمان أن بياناتك وبيانات عملائك في خزنة حديدية.</p>
+                </div>
+                <div class="step-square p-10 border-l-4 border-l-sky-400">
+                    <h3 class="text-2xl font-bold mb-4 text-slate-800 italic">06. الاستضافة والإطلاق</h3>
+                    <p class="text-gray-500 leading-relaxed">نشر الموقع على خوادم Vercel أو Netlify عالية السرعة مع متابعة الأداء الفني بشكل لحظي.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-32 text-center bg-sky-50 rounded-3xl my-20">
+            <h2 class="text-5xl font-black text-slate-900 mb-6">هل أنت مستعد للانطلاق؟</h2>
+            <p class="text-xl text-slate-600 mb-10 max-w-xl mx-auto">نحن نأخذ رؤيتك ونحولها إلى واقع رقمي ملموس. جودة "ألفا" في كل بكسل.</p>
+            <button class="bg-slate-900 text-white px-16 py-5 rounded-full font-bold text-xl hover:bg-sky-600 transition-all duration-500 shadow-2xl">
+                تواصل معنا الآن
+            </button>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t border-gray-100 py-12 text-center">
+        <p class="text-slate-400 font-medium">© 2026 Habbuşalpha Systems. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
